@@ -1,0 +1,6 @@
+# Editör ayarları
+.vscode/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
